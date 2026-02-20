@@ -1,0 +1,107 @@
+.walletPageWrapper {
+  background: #f3f4f6;
+  min-height: 100vh;
+  padding: 24px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  width: 100%;
+}
+
+.walletTopCard {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 18px 22px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  margin-bottom: 22px;
+}
+
+.addWalletBtn {
+  background: #22a06b;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.addWalletBtn:hover {
+  background: #1b8c5d;
+}
+
+.transferBtn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.transferBtn:hover {
+  background: #2f6fe0;
+}
+
+.btnIcon {
+  font-size: 16px;
+}
+
+.walletMainCard {
+  background: #ffffff;
+  border-radius: 18px;
+  height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+
+.walletEmptyState {
+  text-align: center;
+}
+
+.walletIcon {
+  font-size: 48px;
+  color: #9ca3af;
+  margin-bottom: 18px;
+}
+
+.walletEmptyState h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.walletEmptyState p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 18px;
+}
+
+.centerAddBtn {
+  background: #22a06b;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.centerAddBtn:hover {
+  background: #1b8c5d;
+}

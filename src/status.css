@@ -1,0 +1,359 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+.dashboardWrapper {
+  min-height: 100vh;
+  width: 100%;
+  background-color: gainsboro;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+
+
+.topSummaryCard {
+  background: #fff;
+  border-radius: 20px;
+  padding: 10px 20px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+  position: relative;
+  margin-bottom: 30px;
+  width: 70%;
+  height: 140px;
+}
+
+.monthLabel {
+  font-size: 10px;
+  color: #6b7280;
+}
+
+.mainAmount {
+  font-size: 18px;
+  margin: 6px 0;
+}
+
+.expenseLabel {
+  font-size: 10px;
+  color: #9ca3af;
+}
+
+.percentageBadge {
+  position: absolute;
+  top: 25px;
+  right: 30px;
+  background: #fdecec;
+  color: #e74a3b;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.summaryBottomRow {
+  display: flex;
+  justify-content: space-between;
+  
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.miniLabel {
+  font-size: 13px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.healthText {
+  color: #e74a3b;
+}
+
+
+
+.middleCardsContainer {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.totalSpentCard,
+.recurringCard {
+  flex: 1;
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+  min-height: 420px;
+}
+
+.cardTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardTitle {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.cardAmount {
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+.iconBox {
+  padding: 10px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.redBg {
+  background: #fdecec;
+  color: #e74a3b;
+}
+
+.blueBg {
+  background: #e5edff;
+  color: #4e73df;
+}
+
+
+
+.tabRow {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.tabBtn {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.activeTab {
+  background: #e5edff;
+  color: #4e73df;
+}
+
+
+
+.emptyStateBox,
+.emptyRecurring {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #9ca3af;
+  font-size: 14px;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 35px;
+  margin-bottom: 10px;
+  opacity: 0.5;
+}
+
+
+
+.recurringGrid {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.smallBox {
+  flex: 1;
+  background: #f9fafb;
+  border-radius: 14px;
+  padding: 15px;
+  text-align: center;
+}
+
+.smallBox h4 {
+  margin: 6px 0;
+}
+
+.activeBadge {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  background: #e6f4ea;
+  color: #1cc88a;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+
+.chartCard {
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px 30px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.03);
+  width: 80%;
+}
+
+.chartHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.yearToggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.yearBtn {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.activeYear {
+  background: #e5edff;
+  color: #4e73df;
+}
+
+.chartPlaceholder {
+  height: 250px;
+  border: 1px dashed #e5e7eb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+}
+
+.chartLegend {
+  margin-top: 15px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .topSummaryCard {
+    width: 90%;
+  }
+
+  .chartCard {
+    width: 95%;
+  }
+
+  .middleCardsContainer {
+    gap: 15px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+
+  .dashboardWrapper {
+    padding: 15px;
+  }
+
+  
+  .topSummaryCard {
+    width: 100%;
+    height: auto;
+    padding: 18px;
+  }
+
+  .summaryBottomRow {
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 15px;
+  }
+
+  .percentageBadge {
+    position: static;
+    margin-top: 10px;
+    display: inline-block;
+  }
+
+  
+  .middleCardsContainer {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .totalSpentCard,
+  .recurringCard {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .recurringGrid {
+    flex-wrap: wrap;
+  }
+
+  .smallBox {
+    flex: 1 1 calc(50% - 10px);
+  }
+
+  .chartCard {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .chartHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .chartPlaceholder {
+    height: 200px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .mainAmount {
+    font-size: 16px;
+  }
+
+  .cardAmount {
+    font-size: 18px;
+  }
+
+  .tabRow {
+    flex-wrap: wrap;
+  }
+
+  .tabBtn {
+    flex: 1 1 45%;
+    text-align: center;
+  }
+
+  .smallBox {
+    flex: 1 1 100%;
+  }
+
+  .yearToggle {
+    flex-wrap: wrap;
+  }
+
+}
